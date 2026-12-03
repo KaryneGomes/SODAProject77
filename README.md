@@ -24,7 +24,10 @@ npm run dev
 - `GET /usuarios` - lista usuários (admin)
 - `GET /usuarios/:id` - busca usuário (próprio ou admin)
 - `PUT /usuarios/:id` - atualiza usuário (próprio ou admin)
+<<<<<<< HEAD
 - `PUT /usuarios/:id/senha` - altera a própria senha (autenticado, exige senha atual)
+=======
+>>>>>>> 69501362b81f90787f0569269d692c69ed205fd3
 - `DELETE /usuarios/:id` - remove usuário (admin)
 
 - `POST /manifestacoes` - cria manifestação (autenticado)

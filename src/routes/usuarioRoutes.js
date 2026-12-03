@@ -26,12 +26,15 @@ router.post(
     usuarioController.login
 );
 
+<<<<<<< HEAD
 router.put(
     '/:id/senha',
     auth,
     usuarioController.alterarSenha
 );
 
+=======
+>>>>>>> 69501362b81f90787f0569269d692c69ed205fd3
 
 // ===============================
 // LISTAR USUÁRIOS

@@ -272,6 +272,7 @@ exports.login = async (req, res) => {
 
 };
 
+<<<<<<< HEAD
 exports.alterarSenha = async (req, res) => {
   try {
     const id = Number(req.params.id);
@@ -316,6 +317,8 @@ exports.alterarSenha = async (req, res) => {
   }
 };
 
+=======
+>>>>>>> 69501362b81f90787f0569269d692c69ed205fd3
 
 // ===============================
 // LISTAR USUÁRIOS
@@ -495,6 +498,10 @@ exports.editar = async (req, res) => {
     const {
       nome,
       email,
+<<<<<<< HEAD
+=======
+      senha,
+>>>>>>> 69501362b81f90787f0569269d692c69ed205fd3
       tipoUsuario,
       matricula,
       curso,
@@ -505,10 +512,13 @@ exports.editar = async (req, res) => {
       fotoPerfil
     } = req.body;
 
+<<<<<<< HEAD
     if (Object.prototype.hasOwnProperty.call(req.body || {}, 'senha')) {
       return res.status(400).json({ erro: 'Use a rota específica para alterar a senha.' });
     }
 
+=======
+>>>>>>> 69501362b81f90787f0569269d692c69ed205fd3
 
     if (!id) {
 
@@ -666,6 +676,27 @@ exports.editar = async (req, res) => {
     }
 
 
+<<<<<<< HEAD
+=======
+    // Alterar senha
+    if (senha) {
+
+      if (senha.length < 8) {
+
+        return res.status(400).json({
+          erro: 'A senha deve ter pelo menos 8 caracteres'
+        });
+
+      }
+
+
+      atualizacoes.senha =
+        await bcrypt.hash(senha, 10);
+
+    }
+
+
+>>>>>>> 69501362b81f90787f0569269d692c69ed205fd3
     await usuario.update(atualizacoes);
 
 

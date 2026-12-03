@@ -43,11 +43,14 @@ export default function Perfil({ user, request, onSaved, onPhotoSaved }) {
   const [draft, setDraft] = useState(user || {});
   const [status, setStatus] = useState('');
   const [loading, setLoading] = useState(false);
+<<<<<<< HEAD
   const [senhaAtual, setSenhaAtual] = useState('');
   const [novaSenha, setNovaSenha] = useState('');
   const [confirmarNovaSenha, setConfirmarNovaSenha] = useState('');
   const [senhaStatus, setSenhaStatus] = useState('');
   const [senhaLoading, setSenhaLoading] = useState(false);
+=======
+>>>>>>> 69501362b81f90787f0569269d692c69ed205fd3
   const profileFields = fieldsByProfile[user?.tipoUsuario] || fieldsByProfile.aluno;
 
   function updateField(field, value) {
@@ -100,6 +103,7 @@ export default function Perfil({ user, request, onSaved, onPhotoSaved }) {
     }
   }
 
+<<<<<<< HEAD
   async function changePassword() {
     if (!senhaAtual || !novaSenha || !confirmarNovaSenha) {
       setSenhaStatus('Preencha todos os campos de senha.');
@@ -132,6 +136,8 @@ export default function Perfil({ user, request, onSaved, onPhotoSaved }) {
     }
   }
 
+=======
+>>>>>>> 69501362b81f90787f0569269d692c69ed205fd3
   async function pickProfilePhoto() {
     setStatus('');
     try {
@@ -211,6 +217,7 @@ export default function Perfil({ user, request, onSaved, onPhotoSaved }) {
       <FeedbackPressable style={styles.button} onPress={saveProfile} disabled={loading}>
         {loading ? <ActivityIndicator color="#112b3a" /> : <Text style={styles.buttonText}>Salvar alterações</Text>}
       </FeedbackPressable>
+<<<<<<< HEAD
 
       <View style={styles.passwordSection}>
         <Text style={styles.sectionTitle}>Alterar senha</Text>
@@ -244,15 +251,20 @@ export default function Perfil({ user, request, onSaved, onPhotoSaved }) {
           {senhaLoading ? <ActivityIndicator color="#112b3a" /> : <Text style={styles.buttonText}>Alterar senha</Text>}
         </FeedbackPressable>
       </View>
+=======
+>>>>>>> 69501362b81f90787f0569269d692c69ed205fd3
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   card: { backgroundColor: '#1b4053', padding: 22, borderRadius: 20 },
+<<<<<<< HEAD
   passwordSection: { marginTop: 28, paddingTop: 22, borderTopWidth: 1, borderTopColor: '#315267' },
   sectionTitle: { color: 'white', fontSize: 21, fontWeight: 'bold' },
   passwordHint: { color: '#b9c9d7', fontSize: 14, marginTop: 8 },
+=======
+>>>>>>> 69501362b81f90787f0569269d692c69ed205fd3
   backText: { color: '#b9c9d7', fontSize: 15 },
   title: { color: 'white', fontSize: 27, fontWeight: 'bold', marginTop: 18 },
   subtitle: { color: '#b9c9d7', fontSize: 15, marginTop: 8, marginBottom: 14 },

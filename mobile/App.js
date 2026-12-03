@@ -103,6 +103,7 @@ export default function App() {
         ...(options.headers || {}),
       },
     });
+<<<<<<< HEAD
     const responseText = await response.text();
     let data;
     try {
@@ -115,6 +116,10 @@ export default function App() {
     }
 
     if (!response.ok) throw new Error(data?.erro || 'Não foi possível concluir a operação.');
+=======
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.erro || 'Não foi possível concluir a operação.');
+>>>>>>> 69501362b81f90787f0569269d692c69ed205fd3
     return data;
   }
 
@@ -562,7 +567,11 @@ export default function App() {
                   style={[styles.input, styles.respostaInput]}
                   value={respostaDrafts[item.idManifestacao] || ''}
                   onChangeText={(value) => setRespostaDrafts((current) => ({ ...current, [item.idManifestacao]: value }))}
+<<<<<<< HEAD
                   placeholder="Escreva uma resposta"
+=======
+                  placeholder="Escreva uma resposta para o aluno"
+>>>>>>> 69501362b81f90787f0569269d692c69ed205fd3
                   placeholderTextColor="#9aaab5"
                   multiline
                 />
@@ -642,7 +651,11 @@ export default function App() {
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: '#112b3a' },
   content: { flexGrow: 1, justifyContent: 'center', padding: 22, paddingTop: 18 },
+<<<<<<< HEAD
   appHeader: { minHeight: 140, paddingHorizontal: 24, paddingTop: 50, paddingBottom: 16, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', backgroundColor: '#0d2532', borderBottomWidth: 1, borderBottomColor: 'rgba(255,255,255,0.1)', zIndex: 2 },
+=======
+  appHeader: { minHeight: 108, paddingHorizontal: 24, paddingVertical: 16, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', backgroundColor: '#0d2532', borderBottomWidth: 1, borderBottomColor: 'rgba(255,255,255,0.1)', zIndex: 2 },
+>>>>>>> 69501362b81f90787f0569269d692c69ed205fd3
   appBrand: { flexShrink: 1 },
   appLogo: { color: '#59d4b1', fontSize: 34, fontWeight: 'bold', letterSpacing: 4 },
   appTagline: { color: '#b9c9d7', fontSize: 14, marginTop: 2 },
